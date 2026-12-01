@@ -23,8 +23,8 @@ Lower: Reverse the handle, release the lock after unloading, and remove the tool
 
 ## stage      state 
 designing      [done]
-CAD designing     [working] 
-3d printing       [not started] 
+generating stl files     [done] 
+3d printing       [started on 1st dec] 
 assembling     [not started] 
 
 ## Parts and materials (prototype)
@@ -71,21 +71,29 @@ Nylon
 4 folding arms and the arm hub
 Cam and sliding collar with 2 flanges
 4 rollers and 4 links
-Worm and worm wheel
+Worm
+worm wheel with attached nut
 Latch and indicator body
+
 New: ratchet rack, a toothed strip fixed to the inner tube
 New: pawl, mounted on the outer tube
 New: pawl release lever
 
 Purchase
 
-T8 lead screw (about 800 mm) and a T8 brass or bronze nut
 Steel dowel pins, about 18: 12 for arm and link pivots, 4 for strut hinges, 1 for the pawl pivot, 1 for the release lever
 Small pawl spring (torsion or compression), plus a return spring for the latch
 Thin steel rod for the actuator inside the shaft
 M4 bolts and nuts, about 20: 4 strut-to-gearbox, 4 gearbox housing, 4 to fix the rack strip, spares
 PETG, nylon and TPU filament
 
+## Re-design some structure 
+decided to use PLA+ material for 3d printing. 
+the lead screw is actually been printed not bought because the threads need to be well fitted for the threads in the nut of gear 
+
+## 3d printing started [1-12-26] 
+1. started printing the gearbox mechanism first. 
+includes:- Hollow lead screw, gearbox housing, gearbox lid, gear with nut, worm and T-handle 
 
 
 
