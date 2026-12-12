@@ -24,8 +24,8 @@ Lower: Reverse the handle, release the lock after unloading, and remove the tool
 ## stage      state 
 designing      [done]
 generating stl files     [done] 
-3d printing       [started on 1st dec] 
-assembling     [not started] 
+3d printing       [started on 1st dec - ended on 12 dec] 
+assembling     [started on 13 dec] 
 
 ## Parts and materials (prototype)
 
@@ -93,7 +93,10 @@ the lead screw is actually been printed not bought because the threads need to b
 
 ## 3d printing started [1-12-26] 
 1. started printing the gearbox mechanism first. 
-includes:- Hollow lead screw, gearbox housing, gearbox lid, gear with nut, worm and T-handle 
+includes:- Hollow lead screw, gearbox housing, gearbox lid, gear with nut, worm and T-handle
+
+## 3d printing ended [12-12-26] 
+all the mechanisms are printed now its time for assembly
 
 
 
